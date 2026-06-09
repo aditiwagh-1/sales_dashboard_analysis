@@ -1,0 +1,13 @@
+uses:
+dictionary
+loops
+conditional
+modul : random
+filehandeling
+
+
+webste :password
+
+randome module
+file handeling
+real world
